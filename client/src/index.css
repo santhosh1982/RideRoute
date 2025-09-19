@@ -1,0 +1,231 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(0 0% 100%);
+  --foreground: hsl(222.2 84% 4.9%);
+  --card: hsl(0 0% 100%);
+  --card-foreground: hsl(222.2 84% 4.9%);
+  --popover: hsl(0 0% 100%);
+  --popover-foreground: hsl(222.2 84% 4.9%);
+  --primary: hsl(214 100% 40%);
+  --primary-foreground: hsl(210 40% 98%);
+  --secondary: hsl(158 64% 52%);
+  --secondary-foreground: hsl(222.2 84% 4.9%);
+  --muted: hsl(210 40% 96%);
+  --muted-foreground: hsl(215.4 16.3% 46.9%);
+  --accent: hsl(43 96% 56%);
+  --accent-foreground: hsl(222.2 84% 4.9%);
+  --destructive: hsl(0 84.2% 60.2%);
+  --destructive-foreground: hsl(210 40% 98%);
+  --border: hsl(214.3 31.8% 91.4%);
+  --input: hsl(214.3 31.8% 91.4%);
+  --ring: hsl(214 100% 40%);
+  --chart-1: hsl(214 100% 40%);
+  --chart-2: hsl(158 64% 52%);
+  --chart-3: hsl(43 96% 56%);
+  --chart-4: hsl(147.1429 78.5047% 41.9608%);
+  --chart-5: hsl(341.4894 75.2000% 50.9804%);
+  --sidebar: hsl(0 0% 100%);
+  --sidebar-foreground: hsl(222.2 84% 4.9%);
+  --sidebar-primary: hsl(214 100% 40%);
+  --sidebar-primary-foreground: hsl(210 40% 98%);
+  --sidebar-accent: hsl(210 40% 96%);
+  --sidebar-accent-foreground: hsl(214 100% 40%);
+  --sidebar-border: hsl(214.3 31.8% 91.4%);
+  --sidebar-ring: hsl(214 100% 40%);
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: Menlo, monospace;
+  --radius: 0.5rem;
+  --shadow-2xs: 0px 2px 0px 0px hsl(214 100% 40% / 0.00);
+  --shadow-xs: 0px 2px 0px 0px hsl(214 100% 40% / 0.00);
+  --shadow-sm: 0px 2px 0px 0px hsl(214 100% 40% / 0.00), 0px 1px 2px -1px hsl(214 100% 40% / 0.00);
+  --shadow: 0px 2px 0px 0px hsl(214 100% 40% / 0.00), 0px 1px 2px -1px hsl(214 100% 40% / 0.00);
+  --shadow-md: 0px 2px 0px 0px hsl(214 100% 40% / 0.00), 0px 2px 4px -1px hsl(214 100% 40% / 0.00);
+  --shadow-lg: 0px 2px 0px 0px hsl(214 100% 40% / 0.00), 0px 4px 6px -1px hsl(214 100% 40% / 0.00);
+  --shadow-xl: 0px 2px 0px 0px hsl(214 100% 40% / 0.00), 0px 8px 10px -1px hsl(214 100% 40% / 0.00);
+  --shadow-2xl: 0px 2px 0px 0px hsl(214 100% 40% / 0.00);
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+}
+
+.dark {
+  --background: hsl(0 0% 0%);
+  --foreground: hsl(210 40% 98%);
+  --card: hsl(228 9.8039% 10%);
+  --card-foreground: hsl(210 40% 98%);
+  --popover: hsl(0 0% 0%);
+  --popover-foreground: hsl(210 40% 98%);
+  --primary: hsl(214 100% 40%);
+  --primary-foreground: hsl(210 40% 98%);
+  --secondary: hsl(158 64% 52%);
+  --secondary-foreground: hsl(222.2 84% 4.9%);
+  --muted: hsl(0 0% 9.4118%);
+  --muted-foreground: hsl(210 3.3898% 46.2745%);
+  --accent: hsl(43 96% 56%);
+  --accent-foreground: hsl(222.2 84% 4.9%);
+  --destructive: hsl(0 84.2% 60.2%);
+  --destructive-foreground: hsl(210 40% 98%);
+  --border: hsl(210 5.2632% 14.9020%);
+  --input: hsl(207.6923 27.6596% 18.4314%);
+  --ring: hsl(214 100% 40%);
+  --chart-1: hsl(214 100% 40%);
+  --chart-2: hsl(158 64% 52%);
+  --chart-3: hsl(43 96% 56%);
+  --chart-4: hsl(147.1429 78.5047% 41.9608%);
+  --chart-5: hsl(341.4894 75.2000% 50.9804%);
+  --sidebar: hsl(228 9.8039% 10%);
+  --sidebar-foreground: hsl(210 40% 98%);
+  --sidebar-primary: hsl(214 100% 40%);
+  --sidebar-primary-foreground: hsl(210 40% 98%);
+  --sidebar-accent: hsl(205.7143 70% 7.8431%);
+  --sidebar-accent-foreground: hsl(214 100% 40%);
+  --sidebar-border: hsl(205.7143 15.7895% 26.0784%);
+  --sidebar-ring: hsl(214 100% 40%);
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: Menlo, monospace;
+  --radius: 0.5rem;
+  --shadow-2xs: 0px 2px 0px 0px hsl(214 100% 40% / 0.00);
+  --shadow-xs: 0px 2px 0px 0px hsl(214 100% 40% / 0.00);
+  --shadow-sm: 0px 2px 0px 0px hsl(214 100% 40% / 0.00), 0px 1px 2px -1px hsl(214 100% 40% / 0.00);
+  --shadow: 0px 2px 0px 0px hsl(214 100% 40% / 0.00), 0px 1px 2px -1px hsl(214 100% 40% / 0.00);
+  --shadow-md: 0px 2px 0px 0px hsl(214 100% 40% / 0.00), 0px 2px 4px -1px hsl(214 100% 40% / 0.00);
+  --shadow-lg: 0px 2px 0px 0px hsl(214 100% 40% / 0.00), 0px 4px 6px -1px hsl(214 100% 40% / 0.00);
+  --shadow-xl: 0px 2px 0px 0px hsl(214 100% 40% / 0.00), 0px 8px 10px -1px hsl(214 100% 40% / 0.00);
+  --shadow-2xl: 0px 2px 0px 0px hsl(214 100% 40% / 0.00);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+  }
+}
+
+/* Custom styles for the taxi booking app */
+.animated-gradient {
+  background: linear-gradient(-45deg, #1E40AF, #059669, #F59E0B, #7C3AED);
+  background-size: 400% 400%;
+  animation: gradient 15s ease infinite;
+}
+
+@keyframes gradient {
+  0% { 
+    background-position: 0% 50%; 
+  }
+  50% { 
+    background-position: 100% 50%; 
+  }
+  100% { 
+    background-position: 0% 50%; 
+  }
+}
+
+.map-container {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 400px;
+  border-radius: var(--radius);
+  position: relative;
+  overflow: hidden;
+}
+
+.booking-card {
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.95);
+}
+
+.glass-effect {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Loading spinner animations */
+@keyframes spin {
+  0% { 
+    transform: rotate(0deg); 
+  }
+  100% { 
+    transform: rotate(360deg); 
+  }
+}
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
+
+/* Hover and focus states for interactive elements */
+.hover\:scale-105:hover {
+  transform: scale(1.05);
+}
+
+.transition-all {
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+/* Custom scrollbar styles */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Toast notification animations */
+@keyframes slideInRight {
+  from {
+    transform: translateX(calc(100% + var(--viewport-padding)));
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideOutRight {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(calc(100% + var(--viewport-padding)));
+  }
+}
+
+.toast[data-state="open"] {
+  animation: slideInRight 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.toast[data-state="closed"] {
+  animation: slideOutRight 100ms ease-in;
+}
+
+/* Custom form input styles */
+.form-input:focus-within {
+  border-color: hsl(var(--ring));
+  box-shadow: 0 0 0 2px hsl(var(--ring) / 0.2);
+}
+
+/* Map marker pulse animation */
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+.map-marker {
+  animation: pulse 2s infinite;
+}
